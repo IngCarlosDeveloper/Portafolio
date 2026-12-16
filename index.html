@@ -1,280 +1,183 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos Lopez || Full Stack Developer</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Carlos Lopez | Desarrollador Full Stack</title>
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
 </head>
 <body>
-
-    <header class="menu">
-        <nav class="nav-menu">
-           
-                <a class="links" href="#quien-soy">¿Quien Soy?</a>
-                <a class="links" href="#proyectos">Proyectos</a>
-                <a class="links" href="minijuegos/memory_card/memory_card.html">Mini Juegos</a>
-
-                <div class="dropdown">
-                    <a class="links btn-dropdown" href="#">Contacto</a>
-                    <div class="contenido-dropdown">
-                        <a href="https://github.com/IngCarlosDeveloper" target="_blank" rel="noreferrer">
-                            <i class="fa-brands fa-github"></i>
-                            Github
-                        </a>
-                        <a href="https://www.linkedin.com/in/ingcarlosdeveloper/" target="_blank" rel="noreferrer">
-                            <i class="fa-brands fa-linkedin"></i>
-                            Linkedin
-                        </a>
-                        <a href="mailto:carlosmlopez1797@gmail.com">
-                            <i class="fa-solid fa-envelope"></i>
-                            carlosmlopez1797@gmail.com
-                        </a>
-                        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
-                            <i class="fa-brands fa-instagram"></i>
-                            Instagram
-                        </a>
-                    </div>
-                </div>
-            
-        </nav>
-    </header>
-    
-    <div id="quien-soy">
-        
-        <p>
-            Soy un ingeniero en sistemas, nacido en Venezuela <img src="https://flagcdn.com/ve.svg" alt="Venezuela" width="20">. Tengo 20 años, con 5 años de experiencia en programación. Me apasionan los retos técnicos y la creación de soluciones que combinan software, automatización y hardware. <br><br>
-
-            A lo largo de mi trayectoria he trabajado en proyectos personales y prácticos que van desde automatización de procesos con Python hasta sistemas embebidos con microcontroladores. Me gusta aprender de forma autodidacta y constantemente busco mejorar mis habilidades enfrentando problemas reales.<br><br>
-
-            Disfruto especialmente los desafíos que requieren lógica, creatividad y pensamiento analítico, ya que considero que ahí es donde realmente se crece como desarrollador.
-        </p>
-
-
-        <div id="lista-habilidades">
-            <ul id="habilidades-blandas">
-
-                <h2>Habilidades Blandas</h1>
-
-                <li>Bilingue (Español - Nativo / Ingles - C1).</li>
-                <li>Trabajo en equipo.</li>
-                <li>Rapido Aprendizaje.</li>
-                <li>Autodidacta.</li>
-                <li>Alta capacidad de adaptación.</li>
-                <li>Resolución de problemas.</li>
-                <li>Pensamiento lógico y analítico.</li>
-                <li>Experiencia en Automatización de procesos.</li>
-                <li>Creatividad aplicada a problemas técnicos.</li>
-                <li>Optimización de procesos y flujos de trabajo.</li>
-                <li>Comunicación técnica efectiva.</li>
-
-            </ul>
-
-            <ul id="habilidades-tecnicas">
-
-                <h2>Habilidades Tecnicas</h2>
-
-                <li>
-                    <i class="devicon-javascript-plain colored"></i> JavaScript (JS)
-                </li>
-                <li>
-                    <i class="devicon-html5-plain-wordmark colored"></i> HTML / CSS
-                </li>
-                <li>
-                    <i class="devicon-php-plain colored"></i> PHP
-                </li>
-                <li>
-                    <i class="devicon-python-plain colored"></i> Python
-                </li>
-                <li>
-                    <i class="devicon-mysql-plain colored"></i> MySQL
-                </li>
-                <li>
-                    <i class="devicon-cplusplus-plain colored"></i> C++
-                </li>
-                <li>
-                    <i class="devicon-linux-plain colored"></i> Linux
-                </li>
-                <li>
-                    <i class="devicon-arduino-plain-wordmark colored"></i> Microcontroladores (Arduino / ESP32)
-                </li>
-                <li>
-                    <i class="fa-solid fa-network-wired"></i> Redes
-                </li>
-                <li>
-                    <i class="fa-solid fa-server"></i> Servidores
-                </li>
-                <li>
-                    <i class="fa-solid fa-people-group"></i> Scrum
-                </li>
-
-            </ul>
-
+    <!-- DATOS Y MENU FIJO -->
+    <header>
+        <div>
+            <div class="terminal">carlos@ve:~$ whoami</div>
+            <h1>Carlos Lopez</h1>
+            <p class="cargo">Desarrollador Full Stack</p>
+            <p>Ingeniero en Sistemas de Venezuela.<br>Trabajo con software, automatización y sistemas embebidos.</p>
         </div>
 
+        <!-- Marcamos la seccion que estamos leyendo -->
+        <nav aria-label="Principal">
+            <a href="#quien-soy" aria-current="location">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+            <!-- <a href="minijuegos/memory_card/memory_card.html">Mini Juegos</a> -->
+            <a href="#contacto">Contacto</a>
+        </nav>
 
+        <!-- REDES -->
+        <div class="redes">
+            <a href="https://github.com/IngCarlosDeveloper">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/ingcarlosdeveloper/">LinkedIn ↗</a>
+            <a href="mailto:carlosmlopez1797@gmail.com">Correo ↗</a>
+        </div>
+    </header>
 
-    </div>
+    <main>
+        <!-- QUIEN SOY -->
+        <section id="quien-soy">
+            <h2>Sobre mí</h2>
+            <p>Llevo cinco años programando. Me gusta entender cómo se hace una tarea a mano antes de escribir el código que la automatiza. Así empecé a trabajar con <strong>Python</strong>, conectando correos, hojas de cálculo y programas de escritorio.</p>
+            <p>También desarrollo aplicaciones web con <strong>React y Node.js</strong>. Cuando quiero salir de la pantalla, trabajo con microcontroladores y pruebo lo que programo en un prototipo físico.</p>
+        </section>
 
-    <div id="proyectos">
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+            <h2>Proyectos</h2>
+            <!-- DIBUJAMOS EL MAPA, EL FLUJO DE DATOS Y EL REPORTE -->
+            <article>
+                <svg viewBox="0 0 120 80" aria-hidden="true">
+                    <path d="M0 15L120 61M0 46L70 73M20 0L0 51M54 0L22 80M105 0L74 80M120 18L91 8M81 50L120 24M51 80L62 52" opacity=".55"/>
+                    <path d="M13 57L35 65L50 30L67 37" stroke-width="3" stroke-dasharray="4 3"/>
+                    <path fill="#36191e" d="M67 44Q40 12 67 10Q94 12 67 44Z"/><circle cx="67" cy="23" r="5"/>
+                </svg>
+                <div>
+                    <h3>ViveBaruta</h3>
+                    <p>Aplicación turística para explorar el municipio Baruta. Desde el mapa puedes encontrar sitios de interés y ver qué eventos hay cerca, cuándo se realizan y cómo llegar al lugar.</p>
+                    <p>El equipo administra los sitios, las fotos y los eventos desde un panel web. Tanto el panel como la aplicación Android consultan la misma API REST.</p>
+                    <ul class="tecnologias"><li>React</li><li>Capacitor</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Supabase Storage</li></ul>
+                    <!-- FUNCIONES PRINCIPALES -->
+                    <details>
+                        <summary>Funciones principales</summary>
+                        <ul>
+                            <li>Búsqueda de sitios y eventos con sugerencias mientras escribes.</li>
+                            <li>Mapa interactivo con geolocalización y filtros para encontrar eventos cercanos.</li>
+                            <li>Calendario mensual con fechas y detalles de cada actividad.</li>
+                            <li>Panel de administración para registrar sitios, asociar eventos y gestionar imágenes.</li>
+                        </ul>
+                    </details>
+                </div>
+            </article>
 
-    <details>
-        <summary>Vehículo terrestre de exploración con microcontroladores</summary>
+            <!-- SMARTOOLS -->
+            <article>
+                <svg viewBox="0 0 120 80" aria-hidden="true">
+                    <path d="M12 14h31v20H12zM12 14l16 12 15-12M43 24h17v32h17m-6-6 6 6-6 6M81 43h26v25H81zM81 51h26M90 51v17m-9-9h26"/>
+                    <circle cx="60" cy="39" r="4" fill="currentColor"/>
+                </svg>
+                <div>
+                    <h3>Automatización de procesos administrativos</h3>
+                    <p>Automaticé la descarga de adjuntos de Outlook y el procesamiento de archivos de Excel. Desde un servidor local, el programa se conecta por AnyDesk al equipo de cada empresa y carga los datos en A2 Softway y A2 SmartTools.</p>
+                    <p>Al terminar, devuelve los archivos procesados, guarda un respaldo y limpia los archivos temporales.</p>
+                    <ul class="tecnologias"><li>Python</li><li>OpenCV</li><li>TinyTask</li><li>Excel</li></ul>
+                    <!-- FUNCIONES PRINCIPALES -->
+                    <details>
+                        <summary>Funciones principales</summary>
+                        <ul>
+                            <li>Automatización del monitoreo de correos electrónicos mediante Outlook, donde el sistema filtraba mensajes específicos, descargaba archivos adjuntos y procesaba automáticamente documentos Excel.</li>
+                            <li>Integración con AnyDesk para establecer conexiones remotas según el destinatario o la empresa asociada, permitiendo extraer información desde equipos remotos y almacenarla temporalmente en el servidor local.</li>
+                            <li>Desarrollo de automatizaciones capaces de interactuar con aplicaciones de escritorio como A2 Softway Administrativo, A2 SmartTools y Microsoft Excel, utilizando Python, TinyTask y técnicas de reconocimiento visual mediante OpenCV.</li>
+                            <li>Procesamiento, organización y validación de información administrativa para facilitar operaciones internas y disminuir tiempos de ejecución manual.</li>
+                            <li>Implementación de rutinas automáticas de respaldo y limpieza, encargadas de devolver la información procesada a los equipos remotos, eliminar archivos temporales y resguardar la data necesaria en el servidor local.</li>
+                        </ul>
+                    </details>
+                    <a href="https://github.com/IngCarlosDeveloper/Script-Loader_Knight/tree/V2">Ver en GitHub ↗</a>
+                </div>
+            </article>
 
-        <p>
-            Desarrollo de un vehículo terrestre no tripulado orientado a exploración y pruebas de integración entre software, hardware y automatización. 
-            El proyecto fue construido utilizando microcontroladores ESP32, programación en C++ y Python, incorporando transmisión de video en tiempo real 
-            y una interfaz gráfica capaz de calcular y visualizar la trayectoria parabólica del proyectil según el ángulo de la torreta.
-        </p>
+            <!-- REPORTE DE VENTAS -->
+            <article>
+                <svg viewBox="0 0 120 80" aria-hidden="true">
+                    <path d="M17 15h86v51H17zM17 25h86M23 20h3m4 0h3m4 0h3M27 56V45h7v11m6 0V39h7v17m6 0V33h7v23" />
+                    <path d="M70 35h23m-23 9h23m-23 9h16" stroke-width="3"/>
+                </svg>
+                <div>
+                    <h3>Reportes de ventas en Excel</h3>
+                    <p>Escribí un script que descarga los archivos de texto recibidos por correo, separa los datos de cada venta y los ordena en una hoja de Excel. Así puedo revisar el reporte sin copiar cada registro a mano.</p>
+                    <ul class="tecnologias"><li>Python</li><li>Excel</li></ul>
+                    <!-- FUNCIONES PRINCIPALES -->
+                    <details>
+                        <summary>Funciones principales</summary>
+                        <ul>
+                            <li>Conexión automática al correo electrónico para detectar y descargar archivos de texto enviados por distintas fuentes.</li>
+                            <li>Lectura y procesamiento de archivos <strong>.txt</strong>, identificando y separando datos relevantes mediante reglas de filtrado y organización.</li>
+                            <li>Transformación de datos desordenados en hojas de cálculo <strong>Excel (.xlsx)</strong> con un formato estructurado y fácil de interpretar.</li>
+                            <li>Clasificación, limpieza y reorganización automática de información para reducir errores manuales y optimizar tiempos de trabajo.</li>
+                            <li>Generación de reportes listos para uso administrativo y análisis posterior.</li>
+                        </ul>
+                    </details>
+                    <a href="https://github.com/IngCarlosDeveloper/Bot_Reporte_Ventas/tree/V1.0">Ver en GitHub ↗</a>
+                </div>
+            </article>
 
-        <img src="img/tanque.jpeg" alt="" id="img-tanque">
+            <!-- VEHICULO TERRESTRE -->
+            <article>
+                <img src="img/tanque.jpeg" alt="Prototipo del vehículo de orugas" loading="lazy">
+                <div>
+                    <h3>Vehículo terrestre de exploración</h3>
+                    <p>Construí un vehículo de orugas con control inalámbrico y transmisión de video en tiempo real. Usé una ESP32-CAM para enviar las imágenes a una interfaz que desarrollé en Python.</p>
+                    <ul class="tecnologias"><li>ESP32</li><li>C++</li><li>Python</li><li>OpenCV</li></ul>
+                    <!-- FUNCIONES PRINCIPALES -->
+                    <details>
+                        <summary>Funciones principales</summary>
+                        <ul>
+                            <li>Integración de un sistema de control inalámbrico mediante un control de PS3, donde el ESP32 procesa las señales recibidas y coordina el funcionamiento de los distintos componentes del vehículo.
+                                <ul>
+                                    <li>Desplazamiento y control de orugas mediante motores DC.</li>
+                                    <li>Movimiento y orientación de la torreta utilizando servomotores.</li>
+                                    <li>Sistema de disparo controlado por motores dedicados.</li>
+                                </ul>
+                            </li>
+                            <li>Implementación de un módulo ESP32-CAM instalado en la torreta, encargado de transmitir video en tiempo real hacia un servidor web para supervisión remota y visualización de la mira.</li>
+                            <li>Desarrollo de un script en Python utilizando la librería OpenCV (CV2) para procesar el video recibido, añadiendo elementos gráficos como la mira y la representación dinámica de la trayectoria parabólica del proyectil.</li>
+                        </ul>
+                    </details>
+                    <a href="https://github.com/IngCarlosDeveloper/Drone-Terrestre">Ver en GitHub ↗</a>
+                </div>
+            </article>
+        </section>
 
-        <details>
-            <summary>Funciones principales:</summary>
-
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <div>
+                <h2>Habilidades técnicas</h2>
                 <ul>
-
-                    <li>
-                        Integración de un sistema de control inalámbrico mediante un control de PS3, donde el ESP32 procesa las señales recibidas y coordina el funcionamiento de los distintos componentes del vehículo.
-                    </li>
-
-                    <ul>
-                        <li>Desplazamiento y control de orugas mediante motores DC.</li>
-                        <li>Movimiento y orientación de la torreta utilizando servomotores.</li>
-                        <li>Sistema de disparo controlado por motores dedicados.</li>
-                    </ul>
-
-                    <br>
-
-                    <li>
-                        Implementación de un módulo ESP32-CAM instalado en la torreta, encargado de transmitir video en tiempo real hacia un servidor web para supervisión remota y visualización de la mira.
-                    </li>
-
-                    <br>
-
-                    <li>
-                        Desarrollo de un script en Python utilizando la librería OpenCV (CV2) para procesar el video recibido, añadiendo elementos gráficos como la mira y la representación dinámica de la trayectoria parabólica del proyectil.
-                    </li>
-
-                    
-
+                    <li>JavaScript, HTML, CSS y Node.js</li>
+                    <li>Python, PHP y C++</li>
+                    <li>PostgreSQL y MySQL</li>
+                    <li>Linux, redes y servidores</li>
+                    <li>Microcontroladores Arduino y ESP32</li>
+                    <li>Automatización de procesos y Scrum</li>
                 </ul>
-                
-            </details>
+            </div>
+            <div>
+                <h2>Habilidades blandas</h2>
+                <ul>
+                    <li>Trabajo en equipo y comunicación técnica</li>
+                    <li>Aprendizaje autónomo y adaptación</li>
+                    <li>Pensamiento lógico y analítico</li>
+                    <li>Creatividad para resolver problemas</li>
+                    <li>Español nativo e inglés C1</li>
+                </ul>
+            </div>
+        </section>
 
-            <button><a href="https://github.com/IngCarlosDeveloper/Drone-Terrestre">Check Github</a></button>
-    </details>
-
-<details>
-    <summary>Automatización de procesos administrativos con Python</summary>
-
-    <p>
-        Desarrollo de una solución de automatización orientada a optimizar procesos administrativos y reducir tareas manuales repetitivas. 
-        El sistema fue desarrollado en Python e integrado con múltiples aplicaciones y herramientas externas, permitiendo automatizar 
-        flujos de trabajo relacionados con correos electrónicos, procesamiento de archivos, acceso remoto y manipulación de sistemas administrativos.
-    </p>
-
-    <p>
-        El proyecto interactuaba con plataformas y aplicaciones como Outlook, AnyDesk, Microsoft Excel, WinRAR, TinyTask, 
-        A2 Softway Administrativo y A2 SmartTools, coordinando distintos procesos de manera automática desde un servidor local.
-    </p>
-
-    <details>
-        <summary>Funciones principales:</summary>
-
-            <ul>
-
-                <li>
-                    Automatización del monitoreo de correos electrónicos mediante Outlook, donde el sistema filtraba mensajes específicos, descargaba archivos adjuntos y procesaba automáticamente documentos Excel.
-                </li>
-
-                <br>
-
-                <li>
-                    Integración con AnyDesk para establecer conexiones remotas según el destinatario o la empresa asociada, permitiendo extraer información desde equipos remotos y almacenarla temporalmente en el servidor local.
-                </li>
-
-                <br>
-
-                <li>
-                    Desarrollo de automatizaciones capaces de interactuar con aplicaciones de escritorio como A2 Softway Administrativo, A2 SmartTools y Microsoft Excel, utilizando Python, TinyTask y técnicas de reconocimiento visual mediante OpenCV.
-                </li>
-
-                <br>
-
-                <li>
-                    Procesamiento, organización y validación de información administrativa para facilitar operaciones internas y disminuir tiempos de ejecución manual.
-                </li>
-
-                <br>
-
-                <li>
-                    Implementación de rutinas automáticas de respaldo y limpieza, encargadas de devolver la información procesada a los equipos remotos, eliminar archivos temporales y resguardar la data necesaria en el servidor local.
-                </li>
-
-                
-
-            </ul>
-    </details>
-
-    <button><a href="https://github.com/IngCarlosDeveloper/Script-Loader_Knight/tree/V2">Check Github</a></button>
-
-</details>
-
-<details>
-    <summary>Procesamiento y organización automática de datos con Python</summary>
-
-    <p>
-        Desarrollo de un script en Python diseñado para automatizar la extracción, procesamiento y organización de información recibida por correo electrónico. 
-        El sistema era capaz de conectarse automáticamente al correo, descargar archivos en formato <strong>.txt</strong>, interpretar la información contenida 
-        y convertirla en documentos <strong>.xlsx</strong> estructurados y listos para análisis o gestión administrativa.
-    </p>
-
-    <details>
-        <summary>Funciones principales:</summary>
-
-            <ul>
-
-                <li>
-                    Conexión automática al correo electrónico para detectar y descargar archivos de texto enviados por distintas fuentes.
-                </li>
-
-                <br>
-
-                <li>
-                    Lectura y procesamiento de archivos <strong>.txt</strong>, identificando y separando datos relevantes mediante reglas de filtrado y organización.
-                </li>
-
-                <br>
-
-                <li>
-                    Transformación de datos desordenados en hojas de cálculo <strong>Excel (.xlsx)</strong> con un formato estructurado y fácil de interpretar.
-                </li>
-
-                <br>
-
-                <li>
-                    Clasificación, limpieza y reorganización automática de información para reducir errores manuales y optimizar tiempos de trabajo.
-                </li>
-
-                <br>
-
-                <li>
-                    Generación de reportes listos para uso administrativo y análisis posterior.
-                </li>
-
-            </ul>
-    </details>
-
-    <button><a href="https://github.com/IngCarlosDeveloper/Bot_Reporte_Ventas/tree/V1.0">Check Github</a></button>
-</details>
-
-</div>
-
-<script src="js/script.js"></script>
+        <!-- CONTACTO -->
+        <footer id="contacto">
+            <h2>Contacto</h2>
+            <a href="mailto:carlosmlopez1797@gmail.com">carlosmlopez1797@gmail.com ↗</a>
+        </footer>
+    </main>
+    <script src="js/script.js"></script>
 </body>
 </html>
